@@ -167,7 +167,7 @@ The **Edit page** link uses the CMS edit link of the record returned by the page
 ## Development
 
 ```sh
-nvm use          # Node 20
+nvm use          # Node 24
 yarn install
 yarn build       # writes client/dist, which is committed
 yarn lint
